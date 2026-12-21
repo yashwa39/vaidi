@@ -1,0 +1,6 @@
+{
+  "name": "Lily Bouquet",
+  "description": "A generative mathematical point-cloud lily bouquet animation that constructs itself, blooms, and wishes Happy Birthday in sync with music and live code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
